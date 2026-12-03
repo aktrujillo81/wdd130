@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SecurePath Solutions</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+        <link rel = "stylesheet" href = "styles/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/securepath-shield.png" alt = "SecurePath Solutions logo"></a>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="index.html">Main Page</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info page-title">
+            <h1>Contact Us</h1>
+        </section>
+
+        <section class="info">
+            <h2>Site Feedback Form</h2>
+            <form class="feedback-form" action="#" method="post">
+                <div class="field-subject">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select a subject</option>
+                        <option value="general">General Feedback</option>
+                        <option value="content">Content Suggestion</option>
+                        <option value="bug">Report A Problem</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="field-message">
+                    <label for="message">Your Feedback</label>
+                    <textarea id="message" rows="6" placeholder="Type your feedback here..." required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section class="info">
+            <h2>Contact Links</h2>
+            <ul class="contact-links">
+                <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="mailto:info@securepathsolutions.example">Email</a></li>
+                <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="#" target="_blank" rel="noopener">X</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SecurePath Solutions</p>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </footer>
+</body>
+</html>
